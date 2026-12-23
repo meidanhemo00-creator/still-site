@@ -335,3 +335,8 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
 .piece .btn{border-color:var(--ink)}
 .piece .btn:hover{background:var(--ink);color:var(--bone)}
 .piece .ph{box-shadow:none}
+
+/* each piece sits on a very soft, pale field made from its own stone */
+#p001{background:#e9e4da url(img/stone-1.jpg) center/cover}
+#p002{background:#ebe3da url(img/stone-2.jpg) center/cover}
+#p003{background:#ece8df url(img/stone-3.jpg) center/cover}
