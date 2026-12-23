@@ -379,3 +379,13 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
   .story-a{grid-column:1/-1;aspect-ratio:3/3.4}
 }
 .story-text .h-en,.story-text .h-sub,.story-text .sec-en{text-align:center;margin-inline:auto}
+
+/* piece names in English, with a short Hebrew line under ORIGIN */
+.piece-name.lat{font-family:var(--serif);text-transform:uppercase;letter-spacing:.2em;font-size:clamp(15px,1.2vw,18px);margin-top:14px}
+.piece-lead{margin-top:14px;font-size:clamp(16px,1.25vw,18.5px)}
+.piece-lead + .piece-txt{margin-top:8px}
+
+/* the menu stays with you while scrolling */
+.top{z-index:60}
+.nav{position:fixed;bottom:clamp(16px,2.4vw,30px);background:rgba(40,28,20,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+@media (max-width:860px){ .nav{bottom:calc(14px + env(safe-area-inset-bottom))} }
