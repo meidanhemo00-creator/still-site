@@ -9,20 +9,16 @@
   }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
   document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-  // videos load only when they come near the viewport, and pause when they leave it
-  const vio = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      const v = e.target;
-      if (e.isIntersecting) {
-        const s = v.querySelector('source[data-src]');
-        if (s) { s.src = s.dataset.src; s.removeAttribute('data-src'); v.load(); }
-        if (!reduce) v.play().catch(() => {});
-      } else {
-        v.pause();
-      }
-    }
-  }, { rootMargin: '300px 0px' });
-  document.querySelectorAll('video').forEach((v) => vio.observe(v));
+  // every clip plays by itself and loops, like a gif
+  const vids = [...document.querySelectorAll('video')];
+  const kick = () => vids.forEach((v) => {
+    v.muted = true; v.defaultMuted = true; v.loop = true; v.playsInline = true;
+    if (v.paused) { const p = v.play(); if (p) p.catch(() => {}); }
+  });
+  vids.forEach((v) => ['loadeddata', 'canplay', 'pause', 'ended'].forEach((e) => v.addEventListener(e, kick)));
+  ['touchstart', 'click', 'scroll', 'pageshow'].forEach((e) => addEventListener(e, kick, { passive: true }));
+  document.addEventListener('visibilitychange', kick);
+  kick();
 
   // hero frame drifts a little slower than the page
   const frame = document.querySelector('.hero-frame');
