@@ -340,3 +340,18 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
 #p001{background:#e9e4da url(img/stone-1.jpg) center/cover}
 #p002{background:#ebe3da url(img/stone-2.jpg) center/cover}
 #p003{background:#ece8df url(img/stone-3.jpg) center/cover}
+
+/* lighter stone fields */
+#p001{background:linear-gradient(rgba(246,242,235,.5),rgba(246,242,235,.5)),#eee9e0 url(img/stone-1.jpg) center/cover}
+#p002{background:linear-gradient(rgba(246,242,235,.5),rgba(246,242,235,.5)),#efe9e1 url(img/stone-2.jpg) center/cover}
+#p003{background:linear-gradient(rgba(246,242,235,.5),rgba(246,242,235,.5)),#f0ece4 url(img/stone-3.jpg) center/cover}
+
+/* each piece on a fine line pattern drawn from its own stone: erosion contours, strata, chiselled facets */
+#p001{background:#f0ece4 url(img/pat-1.svg) center/cover}
+#p002{background:#f3ece6 url(img/pat-2.svg) center/cover}
+#p003{background:#f1eee7 url(img/pat-3.svg) center/cover}
+
+/* each piece on a pale, sharp photograph of stone like its own: rough white limestone, veined pink stone, split pale stone */
+#p001{background:#f0ece5 url(img/stone-1.jpg) center/cover}
+#p002{background:#f1e6dc url(img/stone-2.jpg) center/cover}
+#p003{background:#eeece7 url(img/stone-3.jpg) center/cover}
