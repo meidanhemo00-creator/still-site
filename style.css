@@ -366,3 +366,16 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
 .carving.reveal{transform:none;transition:opacity 1.1s var(--ease)}
 .carving img{mix-blend-mode:normal}
 .carving.reveal{opacity:1;transition:none}
+
+/* Our Story, centred: text in the middle, the three pictures in a row below */
+.story-grid{grid-template-columns:1fr;justify-items:center;gap:clamp(48px,6vw,84px)}
+.story-text{position:static;text-align:center;max-width:680px}
+.story-text .body p{margin-inline:auto;text-wrap:balance}
+.story-media{width:100%;grid-template-columns:repeat(3,1fr);gap:8px}
+.story-a{grid-column:auto}
+.story-a,.story-b,.story-c{aspect-ratio:3/4}
+@media (max-width:860px){
+  .story-media{grid-template-columns:1fr 1fr}
+  .story-a{grid-column:1/-1;aspect-ratio:3/3.4}
+}
+.story-text .h-en,.story-text .h-sub,.story-text .sec-en{text-align:center;margin-inline:auto}
