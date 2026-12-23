@@ -325,3 +325,13 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
   .stone{grid-template-columns:1fr;text-align:center}
   .stone .steps{text-align:left}
 }
+
+/* pieces on plain, quiet panels: no picture behind them */
+.piece-bg,.piece::after,.piece-flip::after{display:none}
+.piece,.piece-flip{background:#e6dfd3;color:var(--ink)}
+.piece-flip{background:#efece6}
+.piece .piece-tag,.piece .spec dt{color:var(--ink-soft)}
+.piece .spec,.piece .spec div{border-color:var(--line)}
+.piece .btn{border-color:var(--ink)}
+.piece .btn:hover{background:var(--ink);color:var(--bone)}
+.piece .ph{box-shadow:none}
