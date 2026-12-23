@@ -355,3 +355,8 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
 #p001{background:#f0ece5 url(img/stone-1.jpg) center/cover}
 #p002{background:#f1e6dc url(img/stone-2.jpg) center/cover}
 #p003{background:#eeece7 url(img/stone-3.jpg) center/cover}
+
+/* brighter, quieter stone fields */
+#p001{background:linear-gradient(rgba(248,245,240,.5),rgba(248,245,240,.5)),#f3f0ea url(img/stone-1.jpg) center/cover}
+#p002{background:linear-gradient(rgba(249,245,240,.5),rgba(249,245,240,.5)),#f5eee8 url(img/stone-2.jpg) center/cover}
+#p003{background:linear-gradient(rgba(248,246,242,.5),rgba(248,246,242,.5)),#f2f0ec url(img/stone-3.jpg) center/cover}
