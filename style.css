@@ -286,3 +286,11 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
   .hero-word-a{align-self:start}
   .hero-word-b{align-self:end}
 }
+
+/* hero film: a touch more colour everywhere; on phones the hero is exactly the film, uncropped, nothing behind it */
+.hero .hero-frame video{filter:saturate(1.12) !important}
+@media (max-width:860px){
+  .hero{height:auto;min-height:0;aspect-ratio:9/16;background:none}
+  .hero::before{display:none}
+  .hero-frame video{object-fit:contain}
+}
