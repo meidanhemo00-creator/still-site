@@ -294,3 +294,17 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
   .hero::before{display:none}
   .hero-frame video{object-fit:contain}
 }
+
+/* desktop: the dune film back behind the hero film. phones: the film alone, with the logo in its middle */
+@media (min-width:861px){
+  .hero{background:#2a1e15 url(video/dune.jpg) center/cover}
+  .hero::before{display:block}
+  .hero-frame{box-shadow:0 50px 90px -40px rgba(20,12,8,.7)}
+}
+@media (max-width:860px){
+  .hero-bg{display:none}
+  .top{height:auto;min-height:0;aspect-ratio:9/16}
+  .brand{top:50%;transform:translate(-50%,-50%)}
+  .brand .logo{width:min(46vw,190px)}
+  .hero-line{padding-block:74px 132px}
+}

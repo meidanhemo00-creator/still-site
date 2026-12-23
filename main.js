@@ -38,7 +38,7 @@
 
 /* slow, calm playback for every clip */
 document.querySelectorAll('video').forEach(function(v){
-  var r = v.closest('.hero-frame') ? 1 : 0.5;
+  var r = v.closest('.hero-frame') ? 1 : (v.classList.contains('hero-bg') ? 0.7 : 0.5);
   var set = function(){ v.defaultPlaybackRate = r; v.playbackRate = r; };
   set(); ['loadedmetadata','play','playing'].forEach(function(e){ v.addEventListener(e, set); });
 });

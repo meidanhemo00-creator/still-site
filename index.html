@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=142">
+<link rel="stylesheet" href="style.css?v=143">
 </head>
 <body>
 
@@ -29,13 +29,16 @@
 
 <!-- HERO -->
 <section class="hero" aria-label="STILL">
+  <video class="hero-bg" autoplay muted loop playsinline poster="video/dune.jpg" preload="auto" aria-hidden="true">
+    <source src="video/dune.mp4" type="video/mp4">
+  </video>
+
   <div class="hero-line" dir="ltr">
     <p class="hero-word hero-word-a">Life grows</p>
     <span class="rule rule-a"><i></i></span>
     <div class="hero-frame">
-      <video autoplay muted loop playsinline poster="video/hero3.jpg" preload="auto">
-        <source src="video/hero3.mp4" type="video/mp4">
-      </video>
+      <video id="heroFilm" autoplay muted loop playsinline poster="video/hero3.jpg" preload="auto"></video>
+      <script>(function(){var v=document.getElementById('heroFilm');v.muted=true;v.src=matchMedia('(max-width:860px)').matches?'video/hero3m.mp4':'video/hero3.mp4';var p=v.play();if(p)p.catch(function(){});})();</script>
     </div>
     <span class="rule rule-b"><i></i></span>
     <p class="hero-word hero-word-b">from stillness</p>
@@ -312,6 +315,6 @@
   </defs>
 </svg>
 
-<script src="main.js?v=142" defer></script>
+<script src="main.js?v=143" defer></script>
 </body>
 </html>
