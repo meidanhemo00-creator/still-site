@@ -395,3 +395,12 @@ video:not(.piece-bg):not(.hero-bg){filter:sepia(.42) saturate(.92) contrast(1.05
 
 /* room for the fixed menu under the last line */
 .fine{padding-bottom:84px}
+
+/* questions: short, centred, hairlines between */
+.faq{padding-block:clamp(70px,8vw,120px)}
+.faq-wrap{max-width:760px;margin-inline:auto;text-align:center}
+.faq .h-en{text-align:center}
+.faq-list{margin-top:clamp(28px,3.4vw,48px);border-top:1px solid var(--line)}
+.faq-item{padding-block:clamp(20px,2.2vw,30px);border-bottom:1px solid var(--line)}
+.faq-q{font-size:clamp(17px,1.4vw,20px);font-weight:700;text-wrap:balance}
+.faq-a{margin-top:10px;font-size:clamp(15px,1.1vw,16.5px);line-height:1.85;color:var(--ink-soft);max-width:34em;margin-inline:auto;text-wrap:balance}
